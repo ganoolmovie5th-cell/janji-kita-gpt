@@ -500,7 +500,7 @@ export default function Page() {
                   )}
                 </p>
                 <button className="quiet" onClick={() => go("hero")}>
-                  {t("Lihat desain", "Explore designs")} →
+                  {t("Lihat desain", "Explore designs")}
                 </button>
               </div>
             )}
@@ -821,7 +821,7 @@ export default function Page() {
                           )
                         }
                       >
-                        Kirim lewat WhatsApp ↗
+                        Kirim lewat WhatsApp
                       </a>
                     </p>
                   </>
@@ -844,7 +844,7 @@ export default function Page() {
         {view === "pay" && home && (
           <section className="panel max-w-xl mx-auto">
             <button className="quiet" onClick={() => go("edit")}>
-              ← Editor
+              {t("Kembali ke editor", "Back to editor")}
             </button>
             <small>{t("Total pembayaran", "Amount due")}</small>
             <h2>
@@ -1082,13 +1082,13 @@ export default function Page() {
               disabled={!offset}
               onClick={() => run(() => settings(offset - 25))}
             >
-              ←
+              {t("Sebelumnya", "Previous")}
             </button>
             <button
               disabled={admin.orders.length < 25}
               onClick={() => run(() => settings(offset + 25))}
             >
-              →
+              {t("Berikutnya", "Next")}
             </button>
           </>
         )}
